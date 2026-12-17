@@ -1,5 +1,5 @@
 ---
-title: "Ich starte einen ostdeutschen Leseclub"
+title: "Ich starte einen Leseclub"
 slug: "leseclub-ostdeutsch-erudiert"
 date: 2026-12-16
 author: "Tobias Kremkau"
@@ -51,26 +51,21 @@ Am meisten freue ich mich auf die Gespräche. Welche Stelle habt ihr zweimal gel
 
 <aside aria-labelledby="oe-erstes-treffen"
        style="box-sizing: border-box; margin: 2rem 0; padding: clamp(1.25rem, 4vw, 2.25rem); background: #ebe7da; color: #201e1b; border-left: 2px solid #a33e2c; line-height: 1.5;">
-
   <h2 id="oe-erstes-treffen"
       style="margin: 0 0 .4rem; color: #a33e2c; font: bold 1.125rem/1.3 Georgia, 'Times New Roman', serif;">
     Erstes Treffen
   </h2>
-
   <p style="margin: 0 0 .75rem; font: bold clamp(1.65rem, 4vw, 2.5rem)/1.15 Georgia, 'Times New Roman', serif;">
     <time datetime="2027-01-18">Montag, 18. Januar 2027</time>
   </p>
-
   <p style="margin: 0;">
     <strong>Ab <time datetime="18:30">18:30 Uhr</time></strong><br>
     Bündnisgrünes Kreisbüro, Hohe Bude 15, Stendal
   </p>
-
   <div style="margin-top: 1.4rem; padding-top: 1rem; border-top: 1px solid #a33e2c;">
     <h3 style="margin: 0 0 .4rem; color: #a33e2c; font: bold 1.125rem/1.3 Georgia, 'Times New Roman', serif;">
       Weitere geplante Treffen
     </h3>
-
     <p style="margin: 0 0 .4rem; font-weight: bold;">
       <time datetime="2027-02-15">15.02.27</time> ·
       <time datetime="2027-03-15">15.03.27</time> ·
@@ -78,7 +73,6 @@ Am meisten freue ich mich auf die Gespräche. Welche Stelle habt ihr zweimal gel
       <time datetime="2027-05-10">10.05.27</time> ·
       <time datetime="2027-06-07">07.06.27</time>
     </p>
-
     <p style="margin: 0;">
       Jeweils ab <time datetime="18:30">18:30 Uhr</time> in der Hohen Bude 15.
     </p>
