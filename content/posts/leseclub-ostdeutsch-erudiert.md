@@ -67,11 +67,11 @@ Am meisten freue ich mich auf die Gespräche. Welche Stelle habt ihr zweimal gel
       Weitere geplante Treffen
     </h3>
     <p style="margin: 0 0 .4rem; font-weight: bold;">
-      <time datetime="2027-02-15">15.02.27</time> ·
-      <time datetime="2027-03-15">15.03.27</time> ·
-      <time datetime="2027-04-12">12.04.27</time> ·
-      <time datetime="2027-05-10">10.05.27</time> ·
-      <time datetime="2027-06-07">07.06.27</time>
+      <time datetime="2027-02-15">15.02.2027</time> ·
+      <time datetime="2027-03-15">15.03.2027</time> ·
+      <time datetime="2027-04-12">12.04.2027</time> ·
+      <time datetime="2027-05-10">10.05.2027</time> ·
+      <time datetime="2027-06-07">07.06.2027</time>
     </p>
     <p style="margin: 0;">
       Jeweils ab <time datetime="18:30">18:30 Uhr</time> in der Hohen Bude 15.
