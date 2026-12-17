@@ -48,6 +48,8 @@ Am meisten freue ich mich auf die Gespräche. Welche Stelle habt ihr zweimal gel
 
 <b>Welches Buch würdet ihr für die erste Runde vorschlagen?</b> Schreibt mir gern den Titel und ein paar Sätze dazu, warum ihr es gemeinsam lesen möchtet.
 
+Was sich bei »ostdeutsch, erudiert« so tut, welche Bücher wir gerade lesen und wann wir uns das nächste Mal in Stendal treffen, erfahrt ihr in unregelmäßigen Abständen auf [Mastodon](https://literatur.social/@ostdeutsch_erudiert) und [Instagram](https://www.instagram.com/ostdeutsch.erudiert).
+
 
 <aside aria-labelledby="oe-erstes-treffen"
        style="box-sizing: border-box; margin: 2rem 0; padding: clamp(1.25rem, 4vw, 2.25rem); background: #ebe7da; color: #201e1b; border-left: 2px solid #a33e2c; line-height: 1.5;">
