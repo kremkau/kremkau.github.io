@@ -26,6 +26,6 @@ text-decoration: underline;
 
 <p style="text-align: justify;">Beruflich beschäftige ich mich mit Coworking, mobilen Arbeitsformen und dezentralen Arbeitsorten. Für die CoWorkLand-Genossenschaft unterstütze ich Betreiber*innen von Coworking Spaces, verfasse Studien und begleite Projekte, insbesondere mit Blick auf Ostdeutschland.</p>
 
-<p style="text-align: justify;">Seit 2012 bin ich Mitglied von BÜNDNIS 90/DIE GRÜNEN. Zuletzt engagierte ich mich als Beisitzer im Landesvorstand Sachsen-Anhalt (05/2025 bis 11/2025) sowie als Vorsitzender des Kreisverbands Altmark (11/2023 bis 04/2026). Seit 2022 bin ich Mitglied im Digitalbeirat des Ministeriums für Infrastruktur und Digitales Sachsen-Anhalt und seit 2025 im Vorstandsbeirat „Bündnisgrüner Osten“ meiner Bundespartei.</p>
+<p style="text-align: justify;">Seit 2012 bin ich Mitglied von BÜNDNIS 90/DIE GRÜNEN. Von November 2023 bis Oktober 2026 stand ich dem Kreisverband Altmark vor, von Mai bis November 2025 engagierte ich mich zudem als Beisitzer im Landesvorstand Sachsen-Anhalt. In den Jahren 2025 und 2026 wirkte ich darüber hinaus im Vorstandsbeirat „Bündnisgrüner Osten“ meiner Bundespartei mit. Dem Digitalbeirat des Ministeriums für Infrastruktur und Digitales des Landes Sachsen-Anhalt gehörte ich von 2022 bis 2026 an.</p>
 
 <p style="text-align: justify;">Der Blog dient der Sammlung, Einordnung und Veröffentlichung persönlicher Gedanken, Thesen und Erfahrungen.</p>
