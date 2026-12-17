@@ -19,7 +19,6 @@
   {{ partial "twitter_cards.html" . }}
 
   <link rel="stylesheet" href="/css/style.css?v=3">
-  <link rel="stylesheet" href="/css/wassertretstellen-menu.css?v=1">
 </head>
 <body>
   <header class="site-header">
@@ -43,15 +42,7 @@
       <nav class="main-nav" aria-label="Hauptnavigation">
         <a href="{{ site.Home.RelPermalink }}">Start</a>
         <a href="{{ "/rubriken/politik-und-demokratie/" | relURL }}">Politik</a>
-
-        <details class="nav-dropdown">
-          <summary>Land &amp; Leute</summary>
-          <div class="nav-submenu">
-            <a href="{{ "/rubriken/land-und-leute/" | relURL }}">Alle Beiträge</a>
-            <a href="{{ "/rubriken/wassertretstellen/" | relURL }}">Wassertretstellen</a>
-          </div>
-        </details>
-
+        <a href="{{ "/rubriken/land-und-leute/" | relURL }}">Land &amp; Leute</a>
         <a href="{{ "/rubriken/persoenliche-notizen/" | relURL }}">Persönliches</a>
         <a href="{{ "/tags/" | relURL }}">Schlagworte</a>
         <a href="{{ "/ueber-mich/" | relURL }}">Über mich</a>
