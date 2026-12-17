@@ -18,7 +18,7 @@ tags:
 {{< figure
   src="/images/ostdeutsch-erudiert-artikelbild.png"
   alt="Der Schriftzug »ostdeutsch, erudiert« steht neben drei rostrot gebundenen Büchern auf cremefarbenem Grund."
-  caption="Ein Leseclub für Literatur über Ostdeutschland.“
+  caption="Ein Leseclub für Literatur über Ostdeutschland."
   class="post-figure"
 >}}
 
