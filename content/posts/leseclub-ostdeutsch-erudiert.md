@@ -3,7 +3,7 @@ title: "Ich starte einen ostdeutschen Leseclub"
 slug: "leseclub-ostdeutsch-erudiert"
 date: 2026-12-16
 author: "Tobias Kremkau"
-description: "Ein Buch kann Menschen an einen Tisch bringen. Ab Januar 2027 starte ich deshalb den Leseclub »ostdeutsch, erudiert« in Stendal, um gemeinsam mit anderen Literatur über Ostdeutschland zu lesen.“
+description: "Ein Buch kann Menschen an einen Tisch bringen. Ab Januar 2027 starte ich deshalb den Leseclub »ostdeutsch, erudiert« in Stendal, um gemeinsam mit anderen Literatur über Ostdeutschland zu lesen."
 location: Hansestadt Stendal
 rubriken:
   - "Land und Leute"
