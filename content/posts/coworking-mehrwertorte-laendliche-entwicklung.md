@@ -12,6 +12,7 @@ tags:
   - Daseinsvorsorge
   - Regionalentwicklung
   - Coworking
+  - Bigger Picture
 
 ---
 
