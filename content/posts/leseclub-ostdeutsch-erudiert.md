@@ -30,7 +30,7 @@ Die Bücher erzählen vom Leben in der DDR und/oder davon, wie diese Zeit nach d
 
 Jetzt habe ich Redebedarf. In meinem näheren Umfeld kenne ich bloß niemanden, der diese Romane ebenfalls gelesen hat. Deshalb möchte ich ab Januar 2027 einmal im Monat in Stendal mit anderen Menschen zusammenkommen, die Lust haben, Romane über Ostdeutschland zu lesen und darüber zu reden.
 
-##Warum in Stendal?
+## Warum in Stendal?
 
 In Magdeburg gibt es schon viele gute Kulturangebote. In der Altmark fallen mir deutlich weniger Gelegenheiten ein, bei denen man sich regelmäßig trifft, um gemeinsam zu lesen und über das Gelesene zu sprechen. Gerade hier wünsche ich mir mehr solcher Abende.
 
@@ -38,7 +38,7 @@ Seit dem katastrophalen Wahlergebnis im September denke ich öfter darüber nach
 
 Für manche ist das ein Abend, an dem sie sich weniger allein fühlen. Andere nehmen einen Gedanken mit nach Hause, auf den sie für sich allein kaum gekommen wären. Und manchmal macht so ein Abend in dunklen Zeiten auch ein bisschen Hoffnung. Für mich liegt auch darin eine Form des Widersetzens gegen die Faschisierung unseres Landes.
 
-##»ostdeutsch, erudiert«
+## »ostdeutsch, erudiert«
 
 »Erudiert« heißt so viel wie »belesen« und ist selbst schon ein recht vornehmes Wort. »Ostdeutsch« dient in öffentlichen Debatten allzu oft als abwertendes Etikett. Ich habe beides mit Absicht so dicht zusammengerückt. Ein bisschen polarisieren darf der Name. Wenn man an dem Komma kurz hängen bleibt, interessiert mich, warum. Was genau überrascht daran, »ostdeutsch« und »belesen« in einem Atemzug zu hören?
 
