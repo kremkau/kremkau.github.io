@@ -6,7 +6,7 @@ author: "Tobias Kremkau"
 description: "Wie wollen demokratische Parteien politische Ohnmacht überwinden, wenn sie diese in den eigenen Reihen reproduzieren? Über meine Erfahrungen bei den Bündnisgrünen in Sachsen-Anhalt und die verlorene Lust auf Partei."
 location: Magdeburg
 rubriken:
-  - "Politik"
+  - "Politik und Demokratie"
 tags:
   - BÜNDNIS 90/DIE GRÜNEN
   - Organisationsentwicklung
