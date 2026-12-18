@@ -44,7 +44,7 @@ Für manche ist das ein Abend, an dem sie sich weniger allein fühlen. Andere ne
 
 Wie der Leseclub funktionieren wird, weiß ich noch nicht. Lesen wir beim Treffen verschiedene Romane still nebeneinander und sprechen anschließend über das Gelesene? Oder verabreden wir ein paar Kapitel desselben Buches, die alle bis zum nächsten Treffen lesen? Das möchte ich am ersten Abend mit denen besprechen, die da sind.
 
-Ihr müsst keine ausgewiesenen Literaturexpert/*innen sein und auch noch keines der genannten Bücher gelesen haben. Neugier auf Literatur und Freude am gemeinsamen Nachdenken genügen.
+Ihr müsst keine ausgewiesenen Literaturexpert*innen sein und auch noch keines der genannten Bücher gelesen haben. Neugier auf Literatur und Freude am gemeinsamen Nachdenken genügen.
 
 Am meisten freue ich mich auf die Gespräche. Welche Stelle habt ihr zweimal gelesen? Wo hat euch eine Figur überrascht? Und wie kommt es, dass zwei Menschen denselben Satz lesen und etwas ganz Verschiedenes darin hören?
 
