@@ -8,6 +8,10 @@ rubriken:
 url: "/lavo-ruecktritt/"
 aliases:
   - "/lavo-ruecktritt.html"
+tags:
+  - BÜNDNIS 90/DIE GRÜNEN
+  - Partei
+  - Ehrenamt
 ---
 <p style="text-align: justify;">Heute bin ich mit sofortiger Wirkung von meiner Funktion als Beisitzer im Landesvorstand von BÜNDNIS 90/DIE GRÜNEN Sachsen-Anhalt zurückgetreten. Dieser Schritt erfolgt nach einem sehr bewussten Abwägungsprozess. Jetzt, im Anschluss an den Landesparteitag, scheint mir der richtige Zeitpunkt dafür gekommen zu sein.</p>
 
