@@ -8,6 +8,10 @@ rubriken:
 url: "/spitzenkandidatur/"
 aliases:
   - "/spitzenkandidatur.html"
+tags:
+  - BÜNDNIS 90/DIE GRÜNEN
+  - Partei
+  - Wahlkampf
 ---
 <p style="text-align: justify;">Manchmal frage ich mich, ob eine Spitzenkandidatur tatsächlich Ergebnis eines langen, klugen Abwägungsprozesses ist – oder ob sie nicht schlicht aus einer frühen Setzung entsteht. Aus dem Moment, in dem jemand zuerst sagt: Ich will das machen.</p>
 
