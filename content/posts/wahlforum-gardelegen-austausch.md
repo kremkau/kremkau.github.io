@@ -13,6 +13,7 @@ tags:
  - AfD-Faschos
  - Altmark
  - Kirche
+ - Landtagswahl 2026
 
 ---
 
