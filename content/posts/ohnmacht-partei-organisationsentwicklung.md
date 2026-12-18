@@ -48,7 +48,7 @@ Vieles von dem, was ich mir damals für meinen Landesverband wünschte, finde ic
 
 Nun gehört es zu den Tücken der Organisationsentwicklung, dass man für die Veränderung einer Organisation mitunter auf die Zustimmung derjenigen angewiesen ist, die dabei am meisten an Einfluss verlieren würden.
 
-Für die Idee, die Arbeit auf möglichst viele Schultern zu verteilen, waren der geschäftsführende Landesvorstand nicht zu gewinnen. Alles sollte auf das kleine Team der Spitzenkandidatin fokussiert werden. Den Versuchen, auch die Macht zu teilen, haben sie sich meiner Erfahrung nach gerade im Landtagswahlkampf ausgesprochen engagiert widersetzt.
+Für die Idee, die Basis zu unterstützen und die Arbeit auf möglichst viele Schultern zu verteilen, war der geschäftsführende Landesvorstand nicht zu gewinnen. Alles sollte auf das kleine Team der Spitzenkandidatin fokussiert werden. Den Versuchen, auch die Macht zu teilen, haben sie sich meiner Erfahrung nach gerade im Landtagswahlkampf ausgesprochen engagiert widersetzt.
 
 Wenn ich auf einem [Wahlforum in der Gardelegener Bürgerkirche](https://blog.kremkau.io/wahlforum-gardelegen-austausch/) einem AfD-Fascho widerspreche, dürfte sich in meiner Partei recht schnell Einvernehmen darüber herstellen lassen, dass das eine gute und richtige Sache ist. Wie sehr wir den Widerspruch als demokratische Tugend zu schätzen wissen, zeigt sich meines Erachtens aber erst dann, wenn er uns selbst gilt.
 
