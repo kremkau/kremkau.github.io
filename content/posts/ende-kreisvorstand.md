@@ -9,6 +9,11 @@ rubriken:
 url: "/ende-kreisvorstand/"
 aliases:
   - "/ende-kreisvorstand.html"
+tags:
+  - BÜNDNIS 90/DIE GRÜNEN
+  - Kreisverband Altmark
+  - Partei
+  - Ehrenamt
 ---
 <p style="text-align: justify;">Heute wurde mir aus der Landesgeschäftsstelle meiner Partei mitgeteilt, dass der Vorstand meines bündnisgrünen Kreisverbands Altmark – also Jutta und ich – nicht mehr als handlungsfähig gilt. Der Landesvorstand übernimmt ab sofort die Kontrolle über die Geschäftsführung.</p>
 
