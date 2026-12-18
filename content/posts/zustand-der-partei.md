@@ -8,6 +8,11 @@ rubriken:
 url: "/zustand-der-partei/"
 aliases:
   - "/zustand-der-partei.html"
+tags:
+  - BÜNDNIS 90/DIE GRÜNEN
+  - Partei
+  - Ehrenamt
+  - Organisationsentwicklung
 ---
 <p style="text-align: justify;">Gestern Abend hat mich ein bündnisgrüner Bundestagsabgeordneter aus einem anderen Bundesland gefragt, wie es bei uns im Landesverband Sachsen-Anhalt läuft. Meine Antwort kam ohne Zögern – und vielleicht auch ein wenig zu schnell, weil sie mich selbst schon länger beschäftigt: Nach drei Wahlkämpfen in zweieinhalb Jahren ist unsere Landesgeschäftsstelle vor allem eines geworden: eine gut funktionierende Kampagnenmaschine. Was sie dagegen kaum noch ist, ist eine tragende Unterstützungsstruktur für die ehrenamtlich geführten Kreisverbände.</p>
 
