@@ -8,6 +8,11 @@ rubriken:
 url: "/update-kreisvorstand-altmark/"
 aliases:
   - "/update-kreisvorstand-altmark.html"
+tags:
+  - BÜNDNIS 90/DIE GRÜNEN
+  - Kreisverband Altmark
+  - Partei
+  - Ehrenamt
 ---
 <p style="text-align: justify;">Am 24. April schrieb ich <a href="  /ende-kreisvorstand">auf diesem Blog</a>, dass mein Engagement als Kreisvorsitzender der Altmark beendet sei. Unsere damalige Kreisschatzmeisterin war aus Vorstand und Partei ausgetreten, der Kreisvorstand galt damit nicht mehr als handlungsfähig und der Landesvorstand übernahm die Geschäftsführung.</p>
 
