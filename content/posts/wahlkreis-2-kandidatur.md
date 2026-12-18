@@ -8,6 +8,12 @@ rubriken:
 url: "/wahlkreis-2-kandidatur/"
 aliases:
   - "/wahlkreis-2-kandidatur.html"
+tags:
+  - BÜNDNIS 90/DIE GRÜNEN
+  - Partei
+  - Ehrenamt
+  - Wahlkampf
+  - Landtagswahl 2026
 ---
 <p style="text-align: justify;">Heute Nachmittag, am 27. Juni 2026, haben mich die im Wahlkreis 2 lebenden Mitglieder von BÜNDNIS 90/DIE GRÜNEN zu ihrem Direktkandidaten für die Landtagswahl am 6. September gewählt. Weil der Wahlkreis Gebiete aus zwei Landkreisen umfasst – Oebisfelde-Weferlingen, Kalbe (Milde), Klötze und die Hansestadt Gardelegen – , haben darüber gemeinsam Mitglieder der Kreisverbände Altmark und Börde entschieden.</p>
 
