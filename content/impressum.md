@@ -3,7 +3,6 @@ title: "Impressum"
 url: "/impressum/"
 aliases:
   - "/impressum.html"
-  - ---
 build:
   list: never
 ---
