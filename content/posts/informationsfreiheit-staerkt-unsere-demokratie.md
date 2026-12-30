@@ -58,4 +58,3 @@ Die entsprechende Anfrage hatte Arne Semsrott selbst gestellt. Er war ebenfalls 
 Dieser Vorfall steht für mich stellvertretend für die grundsätzliche Bedeutung der Informationsfreiheit. Nur wenn staatliche Informationen zugänglich sind, können wir Bürger*innen uns eine fundierte Meinung bilden, kritisch nachfragen und politische Entscheidungen überprüfen – ganz gleich, um welches Thema es geht.
 
 Informationsfreiheit stärkt deshalb nicht nur die Rechte jedes einzelnen Menschen. Sie stärkt unsere Demokratie insgesamt. Das Informationsfreiheitsgesetz muss erhalten und weiterentwickelt werden – damit staatliches Handeln transparenter, nachvollziehbarer und kontrollierbarer wird.
-```
